@@ -1,0 +1,29 @@
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+
+# Java
+*.class
+bin/
+build/
+target/
+
+# Tomcat
+Servers/
+server.xml
+
+# アップロード画像
+src/main/webapp/uploads/
+uploads/
+
+# ログ
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 一時ファイル
+*.tmp
